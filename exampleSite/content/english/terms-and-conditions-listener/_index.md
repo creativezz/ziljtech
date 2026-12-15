@@ -103,7 +103,7 @@ The laws of India govern these terms. You may use any dispute resolution process
 
 <h2 id="complaints">Complaints, safety reports and support</h2>
 
-For complaints about account access, payments, customer conduct or privacy, contact the **Listener Support Team** at **[ziljtech@gmail.com](mailto:ziljtech@gmail.com)**. You can email us even if you cannot sign in. You can also open **Contact Us** in Listener. For general Listener support, you can [contact us on WhatsApp](https://wa.me/918714828085).
+For complaints about account access, payments, customer conduct or privacy, contact the **Listener Support Team** at **[ziljtech@gmail.com](mailto:ziljtech@gmail.com)**. You can email us even if you cannot sign in. You can also open **Contact Us** in Listener. For general Listener support, use [WhatsApp +91 87148 28085](https://wa.me/918714828085).
 
 We acknowledge complaints within **24 hours** of receipt and resolve routine complaints within **7 days** of receipt. If the law requires a shorter response or resolution time, we follow that shorter deadline.
 
