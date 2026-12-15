@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="{{ site.LanguageCode | default "en-US" }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ .Title }} | ZILJ Tech</title>
+<meta name="description" content="{{ .Description }}">
+<link rel="canonical" href="https://www.ziljtech.com/privacy-policy-listener/">
+<style>
+:root {color-scheme:light}
+body {background:#fff;color:#1a202a;margin:0;font:1rem/1.65 system-ui,sans-serif}
+main {margin:auto;max-width:49rem;padding:clamp(1.5rem,5vw,4rem) 1.25rem 4rem;overflow-wrap:anywhere}
+h1,h2 {color:#10161f;line-height:1.24;letter-spacing:-.02em}
+h1 {font-size:clamp(1.9rem,5vw,2.65rem);margin:0}
+h1+p {font-size:.96rem;color:#49566a;margin:.7rem 0 1.5rem}
+h2 {margin:2rem 0 .65rem;font-size:clamp(1.25rem,3vw,1.5rem)}
+h2[id] {scroll-margin-top:1.25rem}
+h2:target {background:#eaf3ff;outline:.35rem solid #eaf3ff}
+a {color:#1258aa;text-underline-offset:3px}
+nav,.whatsapp {display:flex;flex-wrap:wrap;gap:.75rem;margin:1.25rem 0 1.75rem}
+nav a,.whatsapp a {box-sizing:border-box;display:flex;align-items:center;justify-content:center;flex:1 1 18rem;min-height:3.25rem;border:1px solid #194678;border-radius:.65rem;padding:.8rem .65rem;text-align:center;font-weight:650;line-height:1.45;color:#163a62;text-decoration:none}
+nav a:first-child {color:#fff;background:#173c65}
+.whatsapp a {color:#09503b;background:#f1faf6;border-color:#70ac96}
+a:hover {text-decoration:underline}
+a:focus-visible {outline:3px solid #ab5800;outline-offset:4px}
+table {border-collapse:collapse;text-align:left;font-size:.96rem;line-height:1.58}
+th,td {border-bottom:1px solid #dce1e6;padding:.85rem .7rem;vertical-align:top}
+th:first-child,td:first-child {width:42%;padding-left:0}
+ul {padding-left:1.1rem}
+li {margin-bottom:.7rem}
+@media(max-width:640px){
+  table,tbody,tr,td {display:block}
+  thead {position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+  td,td:first-child {width:auto;padding:0;border:none}
+  td:first-child {font-weight:600;margin-bottom:.35rem}
+  tr {padding:1rem 0;border-bottom:1px solid #dce1e6}
+}
+</style>
+</head>
+<body>
+<main>
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+</main>
+</body>
+</html>
