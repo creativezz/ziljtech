@@ -64,11 +64,10 @@ We delete your Listener account only at your request. You can request deletion e
 
 **From this website**
 
-You can make this request even if you have uninstalled Listener. Use WhatsApp from the mobile number registered to your Listener account. Choose either number below, review the message and tap **Send**. An administrator checks that the sender’s number matches your registered number.
+You can make this request even if you have uninstalled Listener. Use WhatsApp from the mobile number registered to your Listener account. Tap the WhatsApp button below, review the message and tap **Send**. An administrator checks that the sender’s number matches your registered number.
 
 <div class="whatsapp">
 <a href="https://wa.me/918714828085?text=Please%20delete%20my%20Listener%20account%20and%20associated%20data." aria-label="WhatsApp +91 87148 28085 for account deletion">WhatsApp +91 87148 28085</a>
-<a href="https://wa.me/919567668085?text=Please%20delete%20my%20Listener%20account%20and%20associated%20data." aria-label="WhatsApp +91 95676 68085 for account deletion">WhatsApp +91 95676 68085</a>
 </div>
 
 **From the Listener app**
@@ -91,11 +90,10 @@ We delete the bank details and UPI ID used to pay you when you stop working with
 
 You can ask our administrators to delete specific information, such as your profile photo, voice introduction or call history. An administrator deletes the requested items from our active systems within 24 hours of receiving your request. Your account stays active. [Backup copies](#backup-retention) follow a separate schedule.
 
-Use WhatsApp from your registered mobile number. Choose either number below and list the items you want deleted in the draft message. Review the message and tap **Send**. The message asks us to keep your Listener account active.
+Use WhatsApp from your registered mobile number. Tap the WhatsApp button below and list the items you want deleted in the draft message. Review the message and tap **Send**. The message asks us to keep your Listener account active.
 
 <div class="whatsapp">
 <a href="https://wa.me/918714828085?text=Please%20keep%20my%20Listener%20account%20active.%20I%20would%20like%20to%20delete%20only%20the%20following%20data%3A%20" aria-label="WhatsApp +91 87148 28085 for selected data deletion">WhatsApp +91 87148 28085</a>
-<a href="https://wa.me/919567668085?text=Please%20keep%20my%20Listener%20account%20active.%20I%20would%20like%20to%20delete%20only%20the%20following%20data%3A%20" aria-label="WhatsApp +91 95676 68085 for selected data deletion">WhatsApp +91 95676 68085</a>
 </div>
 
 If you ask us to delete your call history, we also delete the related call diagnostics from active systems within the same 24 hours. These include records of network issues, mute status, periods of silence, notification delivery and the reasons calls ended. Deleting call history does not delete your earnings or payment records. The retention rules for payment records above still apply.
