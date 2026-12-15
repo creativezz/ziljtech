@@ -26,7 +26,7 @@ This policy covers how we handle your information in Listener. Our team uses the
 | Call information, including call identifiers, participant account identifiers, times, duration, connection status and how the call ended | Connect calls, display call history, determine earnings, investigate dropped or missed calls and address support or billing disputes. |
 | Device and diagnostic information, including push notification identifiers, app and device information, crash reports, notification delivery, network status and audio activity or quality measurements | Deliver incoming-call alerts, diagnose failures, improve call reliability and understand app performance. Quality records may show whether a call alert reached the device, whether there was an interruption and whether audio activity was detected. Pending diagnostic events may be kept on the device and sent once connectivity returns. |
 | Call duration and earnings associated with your listener account | We use these records to calculate and display your earnings and answer payment questions. |
-| You send us the account holder’s name, bank account number, IFSC and UPI ID via WhatsApp. | We pay your earnings directly by bank transfer or UPI outside the Listener app. |
+| Payout information you provide via WhatsApp | We use this information to pay your earnings by bank transfer or UPI outside the Listener app. |
 | Details you choose to provide when contacting us, including the contents of your support request | Respond to you, investigate the reported issue and follow up. |
 
 ## Microphone access, live calls and uploaded audio
@@ -39,8 +39,8 @@ If you choose to submit a voice introduction for your profile, we store that rec
 
 - DudoTalk customers can see approved profile information used to find and choose listeners. That may include the display name, profile image, bio, languages, skills, qualifications, consultation topics, availability and any voice introduction published to the profile.
 - Authorized ZILJ Tech staff use the information relevant to their responsibilities in listener approval, moderation, operations, payouts and customer support.
-- Within ZILJ Tech, only our Admin and Accounts teams are authorized to view your private registration details, including your phone number, email address, age and place of residence. The same restriction applies to your bank details and UPI ID.
-- Banks and UPI payment providers process the payment details needed for each transfer, such as your bank account number and IFSC for a bank transfer or your UPI ID for a UPI payment.
+- Within ZILJ Tech, only our Admin and Accounts teams are authorized to view your private registration details, including your phone number, email address, age and place of residence. The same restriction applies to your payout information.
+- Banks and UPI payment providers process the payout information needed to complete each transfer.
 - You can choose to receive a one-time password (OTP) by SMS or WhatsApp to sign in. We send your mobile number to MSG91 for SMS delivery or to AiSensy for WhatsApp delivery, depending on your choice.
 - We use Google Firebase and related Google cloud services for account infrastructure, database and media storage, cloud functions, notifications and crash reporting. We use Agora to deliver real-time voice calls.
 - All verified listeners can choose to create a profile photo with AI. If you use this feature, we send the description you type to Google Gemini to generate image options. We store your description with the images in Firebase Storage. If you submit an image for review, we keep it and its description for review and remove the other options. If you submit none, we schedule the temporary images and their attached descriptions for deletion after 24 hours.
@@ -82,9 +82,9 @@ We delete your Listener account within 3 days of receiving your request through 
 
 Stopping work does not automatically delete your account. We remove your approved registration form when you stop working. Your account ID and registered mobile number remain linked to your account until you request deletion so that we can identify the account and process your request.
 
-**Bank details and payment records**
+**Payout information and payment records**
 
-We delete the bank details and UPI ID used to pay you when you stop working with us or when we delete your account, whichever happens first. After that, we keep only the earnings and payment records that tax and accounting laws require us to retain. We delete those records when the required retention period ends.
+We delete your payout information when you stop working with us or when we delete your account, whichever happens first. If we need payout information again to settle an outstanding balance, we request it separately and delete it after the final payment. We keep only the earnings and payment records that tax and accounting laws require us to retain. We delete those records when the required retention period ends.
 
 <h2 id="data-deletion">Delete selected data and keep your Listener account</h2>
 

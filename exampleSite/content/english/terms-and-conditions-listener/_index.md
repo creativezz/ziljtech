@@ -65,7 +65,7 @@ We calculate earnings using the applicable per-minute rate and recorded call dur
 - **Tax deductions.** We deduct only taxes required by applicable law, including tax deducted at source (TDS) where applicable. A qualifying payout still goes ahead if deductions bring the amount you receive below ₹3,000.
 - **Rate changes.** ZILJ Tech may revise the per-minute rates. We will notify you in advance. Changes apply from the start of the next payout week and do not change earnings for earlier calls.
 
-ZILJ Tech pays you outside the app by bank transfer or UPI. Customers must not pay you directly. Provide accurate payment details only to our authorized Admin or Accounts team through the agreed support channel. Never share a bank password, UPI PIN or one-time code.
+ZILJ Tech pays you outside the app by bank transfer or UPI. Customers must not pay you directly. Provide accurate payout information only to our authorized Admin or Accounts team through the agreed support channel. Never share a bank password, UPI PIN or one-time code.
 
 If a payment is missing or an entry looks wrong, [contact support](#complaints) with the payout week or the date and approximate time of the call.
 
@@ -79,7 +79,7 @@ If we end your access, you can no longer receive calls. You keep the right to pa
 
 Whether you leave or ZILJ Tech permanently ends your access, we pay all outstanding earnings within **30 days** of the end of your engagement. **The ₹3,000 minimum does not apply.** We deduct only legally required taxes.
 
-We try to settle the balance before removing your bank details and UPI ID. If a balance remains after those details are removed, our authorized team will ask you separately for the information needed to make the final payment. We use it only for that payment and delete it after use. We retain only the payment records required by tax and accounting law.
+We try to settle the balance before removing your payout information. If a balance remains, our authorized team will request the information needed for the final payment separately. We use it only for that payment and delete it after use. We retain only the payment records required by tax and accounting law.
 
 <h2 id="account-deletion">Deleting your account or selected data</h2>
 
