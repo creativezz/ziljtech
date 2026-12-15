@@ -21,7 +21,7 @@ By using Listener, you agree to these terms. If you do not agree, please do not 
 
 ## Your role and eligibility
 
-You must be **18 or older** to register or work as a listener. You provide listening services to ZILJ Tech as an independent contractor (freelancer) under your agreement with the company. Nothing in these terms removes any rights or protections that apply to you by law.
+You must be **18 or older** to register or work as a listener. You provide listening services to ZILJ Tech as an independent contractor (freelancer) under these terms. Nothing in these terms removes any rights or protections that apply to you by law.
 
 Sign in with your own mobile number and the one-time code sent by SMS or WhatsApp. Keep the code private. Do not let anyone else use your account. If you lose access to your number or suspect someone else is using your account, [contact support](#complaints).
 
@@ -53,7 +53,7 @@ Your role is to listen. Listener does not provide medical treatment, mental heal
 
 1. Stay calm and listen without judgment. Ask whether the customer is in immediate danger or is thinking about harming themselves now.
 2. **If there is immediate danger**, ask the customer or someone nearby to call **112 in India** for emergency assistance. Outside India, use the local emergency number. Encourage the customer to get a trusted person to stay with them. If safe and possible, stay connected while help is arranged, without delaying an emergency call.
-3. If there is no immediate danger, encourage the customer to speak with a qualified health professional and someone they trust.
+3. If there is no immediate danger, encourage the customer to speak with a qualified health professional or someone they trust. In India, customers can also call **Tele-MANAS at [14416](tel:+9114416?oai_link_source=model_response_hotline)** for free mental health support, 24 hours a day, in multiple languages.
 4. Report the safety concern through **Contact Us** once urgent help has been addressed. Do not wait for app support before seeking emergency help.
 
 <h2 id="earnings">Earnings and weekly payouts</h2>
@@ -103,7 +103,9 @@ The laws of India govern these terms. You may use any dispute resolution process
 
 <h2 id="complaints">Complaints, safety reports and support</h2>
 
-For complaints about account access, payments, customer conduct or privacy, email **[ziljtech@gmail.com](mailto:ziljtech@gmail.com)**. You can also open **Contact Us** in Listener. You can email us even if you cannot sign in. For general Listener support, you can also [contact us on WhatsApp](https://wa.me/918714828085).
+For complaints about account access, payments, customer conduct or privacy, contact the **Listener Support Team** at **[ziljtech@gmail.com](mailto:ziljtech@gmail.com)**. You can email us even if you cannot sign in. You can also open **Contact Us** in Listener. For general Listener support, you can [contact us on WhatsApp](https://wa.me/918714828085).
+
+We acknowledge complaints within **24 hours** of receipt and resolve routine complaints within **7 days** of receipt. If the law requires a shorter response or resolution time, we follow that shorter deadline.
 
 Briefly describe the issue, when it happened and what you would like us to review. Include only the information needed to identify your account or the relevant call or payout. Do not send passwords, PINs or one-time codes.
 
