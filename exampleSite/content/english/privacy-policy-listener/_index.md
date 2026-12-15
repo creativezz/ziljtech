@@ -26,7 +26,7 @@ This policy covers how we handle your information in Listener. Our team uses the
 | Call information, including call identifiers, participant account identifiers, times, duration, connection status and how the call ended | Connect calls, display call history, determine earnings, investigate dropped or missed calls and address support or billing disputes. |
 | Device and diagnostic information, including push notification identifiers, app and device information, crash reports, notification delivery, network status and audio activity or quality measurements | Deliver incoming-call alerts, diagnose failures, improve call reliability and understand app performance. Quality records may show whether a call alert reached the device, whether there was an interruption and whether audio activity was detected. Pending diagnostic events may be kept on the device and sent once connectivity returns. |
 | Call duration and earnings associated with your listener account | We use these records to calculate and display your earnings and answer payment questions. |
-| Payout information you provide via WhatsApp | We use this information to pay your earnings by bank transfer or UPI outside the Listener app. |
+| You send us your payout information via WhatsApp only if you want to receive your earnings. The Listener app does not ask for or store this information. | We use this information to pay your earnings by bank transfer or UPI outside the Listener app. |
 | Details you choose to provide when contacting us, including the contents of your support request | Respond to you, investigate the reported issue and follow up. |
 
 ## Microphone access, live calls and uploaded audio
