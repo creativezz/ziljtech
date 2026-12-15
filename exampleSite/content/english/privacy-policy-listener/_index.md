@@ -33,8 +33,6 @@ This policy covers how we handle your information in Listener. Our team uses the
 
 Listener uses your microphone to transmit your voice during an in-app call. We do not record live calls or store the audio of your conversations. Call history and quality reports may include call duration, interruptions and periods without detected speech.
 
-If you choose to submit a voice introduction for your profile, we store that recording for review and playback on your approved profile.
-
 ## Who can access information
 
 - DudoTalk customers can see approved profile information used to find and choose listeners. That may include the display name, profile image, bio, languages, skills, qualifications, consultation topics, availability and any voice introduction published to the profile.
