@@ -60,7 +60,7 @@ You can manage editable profile information in Listener. You can manage micropho
 
 <h2 id="account-deletion">Request deletion of your Listener account</h2>
 
-We delete your Listener account only at your request, even after you stop working with us.
+We delete your Listener account only at your request. You can request deletion even after you stop working with us.
 
 **From this website**
 
@@ -77,15 +77,19 @@ In versions with this option, open **Menu → Settings → Delete Account** and 
 
 The app sends your account ID, the time of your request and your verified mobile number, if available, to our administrators. You can reopen **Delete Account** to check whether your request is pending. An administrator removes the request from the list after completing the deletion.
 
-We delete your Listener account within 3 days of receiving your request through either method. At that time, we permanently delete your registration and profile details, photos, voice introduction, full call history, call diagnostic records and other data linked to your Listener account.
+We delete your Listener account within 3 days of receiving your request through either method. We remove your sign-in details, registration form, profile, photos, voice introduction, call history and call diagnostics from our active systems. The rules below explain what happens to payment records and [backup copies](#backup-retention).
 
-We delete your account data from our backups at the same time we delete your Listener account.
+**If you stop working with us**
 
-We keep your bank details, earnings records and payment history only for as long as you work with us as a listener.
+Stopping work does not automatically delete your account. We remove your approved registration form when you stop working. Your account ID and registered mobile number remain linked to your account until you request deletion so that we can identify the account and process your request.
+
+**Bank details and payment records**
+
+We delete the bank details and UPI ID used to pay you when you stop working with us or when we delete your account, whichever happens first. After that, we keep only the earnings and payment records that tax and accounting laws require us to retain. We delete those records when the required retention period ends.
 
 <h2 id="data-deletion">Delete selected data and keep your Listener account</h2>
 
-You can ask our administrators to delete specific information, such as your profile photo, voice introduction or call history. An administrator manually deletes the requested items and any backup copies of those items within 24 hours of receiving your request. Your account stays active.
+You can ask our administrators to delete specific information, such as your profile photo, voice introduction or call history. An administrator deletes the requested items from our active systems within 24 hours of receiving your request. Your account stays active. [Backup copies](#backup-retention) follow a separate schedule.
 
 Use WhatsApp from your registered mobile number. Choose either number below and list the items you want deleted in the draft message. Review the message and tap **Send**. The message asks us to keep your Listener account active.
 
@@ -94,13 +98,21 @@ Use WhatsApp from your registered mobile number. Choose either number below and 
 <a href="https://wa.me/919567668085?text=Please%20keep%20my%20Listener%20account%20active.%20I%20would%20like%20to%20delete%20only%20the%20following%20data%3A%20" aria-label="WhatsApp +91 95676 68085 for selected data deletion">WhatsApp +91 95676 68085</a>
 </div>
 
-If you ask us to delete your call history, we also delete all related call diagnostic records within the same 24 hours. These include records of network issues, mute status, periods of silence, notification delivery and the reasons calls ended. We keep your earnings records and payment history for as long as you work with us as a listener.
+If you ask us to delete your call history, we also delete the related call diagnostics from active systems within the same 24 hours. These include records of network issues, mute status, periods of silence, notification delivery and the reasons calls ended. Deleting call history does not delete your earnings or payment records. The retention rules for payment records above still apply.
 
 <h2 id="registration-retention">How long we keep your registration information</h2>
 
-- **Approved** — We keep the information you submitted in your registration form only for as long as you work with us as a listener.
+- **Approved** — We delete your registration form when you stop working with us or when we delete your account, whichever happens first.
 - **Pending** — If your application is still pending 30 days after you submit it, our administrators manually delete the information you submitted.
 - **Rejected** — Our administrators manually delete the information you submitted within 7 days of the rejection.
+
+<h2 id="backup-retention">How long backup copies remain</h2>
+
+The 24-hour and 3-day deadlines apply to the systems we use to run Listener. Copies made before deletion may remain in backups.
+
+- **Automatic database backups** become eligible for deletion 30 days after each backup is created. Once deleted, a backup remains recoverable for 7 more days. This usually takes about 37 days from the backup date. Processing can take longer.
+- **Uploaded files** such as photos and voice introductions may remain recoverable in cloud storage for 7 days after deletion.
+- **Manual exports** are separate from automatic backups. Within 30 days of receiving your request, our administrators remove the requested data from manual exports or securely delete the exports that contain it.
 
 ## Security and processing locations
 
