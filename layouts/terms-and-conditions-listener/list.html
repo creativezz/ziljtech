@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="{{ site.LanguageCode | default "en-US" }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ .Title }} | ZILJ Tech</title>
+<meta name="description" content="{{ .Description }}">
+<link rel="canonical" href="https://www.ziljtech.com/terms-and-conditions-listener/">
+<style>
+:root {color-scheme:light}
+body {background:#fff;color:#1a202a;margin:0;font:1rem/1.65 system-ui,sans-serif}
+main {margin:auto;max-width:49rem;padding:clamp(1.5rem,5vw,4rem) 1.25rem 4rem;overflow-wrap:anywhere}
+h1,h2 {color:#10161f;line-height:1.24;letter-spacing:-.02em}
+h1 {font-size:clamp(1.85rem,5vw,2.65rem);margin:0;text-wrap:balance}
+h1+p {font-size:.96rem;color:#49566a;margin:.7rem 0 1.5rem}
+h2 {margin:2rem 0 .65rem;font-size:clamp(1.25rem,3vw,1.5rem);scroll-margin-top:1.25rem}
+h2:target {text-decoration:underline;text-decoration-color:#88aacc;text-underline-offset:.22em}
+a {color:#1258aa;text-underline-offset:3px}
+nav {display:flex;flex-wrap:wrap;gap:.4rem 1.25rem;padding:.6rem 0;margin:1.25rem 0;border-block:1px solid #dce1e6}
+nav a {display:flex;align-items:center;min-height:2.8rem;font-weight:650}
+a:focus-visible {outline:3px solid #ab5800;outline-offset:4px}
+ul {padding-left:1.15rem}
+li {margin-bottom:.75rem}
+@media(max-width:38rem){nav {display:block}nav a {width:fit-content}}
+</style>
+</head>
+<body>
+<main>
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+</main>
+</body>
+</html>
